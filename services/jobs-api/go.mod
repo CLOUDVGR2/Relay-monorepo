@@ -3,7 +3,7 @@ module github.com/CLOUDVGR2/Relay/services/jobs-api
 go 1.26.10
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/gin-gonic/gin v1.10.0
 	github.com/prometheus/client_golang v1.23.2
 	github.com/rabbitmq/amqp091-go v1.15.0
